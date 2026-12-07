@@ -24,7 +24,7 @@ On a phone, choose "Add to Home Screen" in the browser menu to open it full scre
 | Hourly leverage and flow chart, OKX open-interest history | OKX statistics, collected by this repository's job (see below) |
 | Spot ETF daily net flows | CoinMarketCap, collected by the same job, because CoinMarketCap does not let a web page read it |
 
-Every section is labelled with its time. If a source cannot be reached, that section falls back to a **snapshot** stored inside `index.html`, taken on 22 November 2026 (Hong Kong time), and its label says 快照 (snapshot).
+Every section is labelled with its time. If a source cannot be reached, that section falls back to a **snapshot** stored inside `index.html`, taken on 7 December 2026 (Hong Kong time), and its label says 快照 (snapshot).
 
 Opening the 衍生品 tab reads the first two pages of CoinGecko's derivatives list (500 contracts, busiest first, which hold more than 99% of these coins' open interest on the ten exchanges) and pages through a day of OKX liquidation orders, so it takes longer than the other tabs.
 
@@ -68,7 +68,7 @@ OKX does not let a web page read these statistics, and keeps only about a day of
 
 The same job also collects the last 90 days of US spot ETF net flows for the three coins from CoinMarketCap.
 
-GitHub starts scheduled jobs on a best-effort basis, and in its first days it started this one only every 6 to 11 hours, not every hour. Between runs, the chart and the rebound check's hourly conditions show the time of the last update. After two and a half hours the rebound check stops counting them.
+GitHub starts scheduled jobs on a best-effort basis, and in its first three weeks it started this one only every 5 to 26 hours (about 9 hours typically), not every hour. When a gap runs past a day, the liquidations from its start are lost, because OKX no longer has them. Between runs, the chart and the rebound check's hourly conditions show the time of the last update. After two and a half hours the rebound check stops counting them.
 
 To run it by hand: Actions → Update OKX hourly data → Run workflow. GitHub pauses scheduled workflows in a public repository after 60 days without activity; if that happens, the same page offers to turn it back on.
 
